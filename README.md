@@ -5,6 +5,8 @@ Herdr supplies shipped mods, icons, and generated API declarations.
 
 ## Appearance
 
+<img width="1512" height="962" alt="image" src="https://github.com/user-attachments/assets/53415232-ccc2-4a30-875c-b26e431d8be5" />
+
 ## Keymap
 
 Ctrl-T opens picker. Left/right or h/l changes directory; up/down or
