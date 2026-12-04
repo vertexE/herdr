@@ -1,0 +1,10 @@
+{
+  "place": "none",
+  "title": "Directory switcher",
+  "overlay": {
+    "kind": "popup",
+    "at": "top",
+    "offset": 48,
+    "width": 440
+  }
+}

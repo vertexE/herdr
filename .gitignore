@@ -1,0 +1,27 @@
+# Track only personal config. Herdr owns everything else.
+/*
+!/.gitignore
+!/README.md
+!/keys.json
+!/settings.json
+!/layouts/
+/layouts/*
+!/layouts/directory-tabs.json
+!/themes/
+/themes/*
+!/themes/forest-canopy.json
+!/mods/
+/mods/*
+!/mods/directory-tabs/
+!/mods/directory-switcher/
+/mods/directory-tabs/*
+!/mods/directory-tabs/main.js
+!/mods/directory-tabs/sidebar.js
+!/mods/directory-tabs/mod.json
+!/mods/directory-tabs/jsconfig.json
+!/mods/directory-tabs/slant-left.svg
+!/mods/directory-tabs/slant-right.svg
+/mods/directory-switcher/*
+!/mods/directory-switcher/main.js
+!/mods/directory-switcher/mod.json
+!/mods/directory-switcher/jsconfig.json
